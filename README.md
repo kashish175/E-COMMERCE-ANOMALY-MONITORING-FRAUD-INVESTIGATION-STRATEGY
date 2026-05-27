@@ -13,7 +13,7 @@
 
 ## 3. How to Run the ETL End-to-End
 To reproduce the data engineering pipeline locally:
-1. Make sure all your raw data files (e.g., `orders.csv`, `users.csv`) are placed in the `/data/` directory.
+1. Make sure all raw data/project data files (e.g., `orders.csv`, `users.csv`) are placed in the `/data/` directory.
 2. Run the ETL script located at `/etl/etl_pipeline.py`.
 3. The script will automatically load the raw data, clean it, execute the necessary joins, engineer the behavioral features, and calculate the final risk scores for every order.
 
